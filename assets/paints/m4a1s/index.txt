@@ -1,0 +1,12 @@
+Fade	fade.png
+Moss Quartz	moss_quartz.png
+Atomic Alloy	atomic_alloy.png
+Blue Phosphor	blue_phosphor.png
+Knight	knight.png
+Dark Water	dark_water.png
+Hot Rod	hot_rod.png
+Basilisk	basilisk.png
+Guardian	guardian.png
+Master Piece	master_piece.png
+Flashback	flashback.png
+Hyper Beast	hyper_beast.png

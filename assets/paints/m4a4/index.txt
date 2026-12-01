@@ -1,0 +1,12 @@
+Mainframe	mainframe.png
+Daybreak	daybreak.png
+Bullet Rain	bullet_rain.png
+Global Offensive	global_offensive.png
+Asiimov	asiimov.png
+Howl	howl.png
+龍王 (Dragon King)	dragon_king.png
+Cyber Security	cyber_security.png
+Desolate Space	desolate_space.png
+Poly Mag	poly_mag.png
+Evil Daimyo	evil_daimyo.png
+Griffin	griffin.png

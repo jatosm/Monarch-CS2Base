@@ -1,0 +1,12 @@
+Blaze	blaze.png
+Hypnotic	hypnotic.png
+Bronze Deco	bronze_deco.png
+Meteorite	meteorite.png
+Cobalt Disruption	cobalt_disruption.png
+Night Heist	night_heist.png
+Emerald Jörmungandr	emerald_j_rmungandr.png
+The Bronze	the_bronze.png
+Golden Koi	golden_koi.png
+Sunset Storm 壱	sunset_storm.png
+Midnight Storm	midnight_storm.png
+Sunset Storm 弐	sunset_storm.png

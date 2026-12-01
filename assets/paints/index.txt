@@ -1,0 +1,15 @@
+AUTOEXEC	autoexec.png
+Crane Flight	crane_flight.png
+Searing Rage	searing_rage.png
+Consequence of the Jinn	consequence_of_the_jinn.png
+The Oligarch	the_oligarch.png
+The Outsiders	the_outsiders.png
+Inheritance	inheritance.png
+Hydroponic	hydroponic.png
+Cartel	cartel.png
+Case Hardened	case_hardened.png
+Phantom Disruptor	phantom_disruptor.png
+Neon Revolution	neon_revolution.png
+Legion of Anubis	legion_of_anubis.png
+Asiimov	asiimov.png
+Uncharted	uncharted.png

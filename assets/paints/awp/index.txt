@@ -1,0 +1,12 @@
+Fade	fade.png
+Man-o'-war	man_o_war.png
+PAW	paw.png
+Graphite	graphite.png
+Lightning Strike	lightning_strike.png
+Silk Tiger	silk_tiger.png
+Worm God	worm_god.png
+Black Box	black_box.png
+Ice Coaled	ice_coaled.png
+LongDog	longdog.png
+Printstream	printstream.png
+Queen's Gambit	queen_s_gambit.png
